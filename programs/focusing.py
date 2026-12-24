@@ -26,12 +26,15 @@ gr = lambda al: 3-6*al                                                       # t
 check('F3', gr(Fr(1, 3)) == 1 and gr(Fr(7, 20)) < 1); control('F3', not gr(Fr(3, 10)) < 1)
 
 sc = lambda al: (al, 2*al-1)                                                  # t^-1 (k t^2)^al
-check('F4', [sc(Fr(*q)) for q in ((1, 5), (2, 9), (1, 4), (1, 3))] == [L5, (Fr(2, 9), Fr(-5, 9)), L4, (Fr(1, 3), Fr(-1, 3))])
+check('F4', [sc(Fr(*q)) for q in ((1, 5), (2, 9), (5, 22), (1, 4), (3, 10), (1, 3))] == [L5, (Fr(2, 9), Fr(-5, 9)), (Fr(5, 22), Fr(-6, 11)), L4, (Fr(3, 10), Fr(-2, 5)), (Fr(1, 3), Fr(-1, 3))])
 ex = lambda al: (sc(al)[0]+sc(al)[1], -3*sc(al)[1])                           # t = k l^-3: the scale is k^i l^j, to be compared with l (l^2/k)^(1-3al)
-check('F5', all(ex(al) == (3*al-1, 1+2*(1-3*al)) for al in (Fr(1, 5), Fr(2, 9), Fr(1, 4), Fr(1, 3))) and [1-3*Fr(*q) for q in ((1, 5), (2, 9), (1, 4), (1, 3))] == [Fr(2, 5), Fr(1, 3), Fr(1, 4), 0])
+check('F5', all(ex(al) == (3*al-1, 1+2*(1-3*al)) for al in (Fr(1, 5), Fr(2, 9), Fr(5, 22), Fr(1, 4), Fr(3, 10), Fr(1, 3))) and [1-3*Fr(*q) for q in ((1, 5), (2, 9), (5, 22), (1, 4), (3, 10), (1, 3))] == [Fr(2, 5), Fr(1, 3), Fr(7, 22), Fr(1, 4), Fr(1, 10), 0])
 control('F5', not ex(Fr(1, 5)) == (3*Fr(1, 5)-1, 1+3*(1-3*Fr(1, 5))))
-kap = 2.612e-70; val = [kap**al*3000**(1-2*al) for al in (1/5, 2/9, 1/4, 1/3)]
-check('F6', all(abs(x/y-1) < .03 for x, y in zip(val, (1.5e-12, 2.9e-14, 2.2e-16, 9.2e-23))) and abs(kap/1e9/2.6e-79-1) < .01, ', '.join('%.2e' % x for x in val))
+kap = 2.612e-70; val = [kap**al*3000**(1-2*al) for al in (1/5, 2/9, 5/22, 1/4, 3/10, 1/3)]
+check('F6', all(abs(x/y-1) < .03 for x, y in zip(val, (1.5e-12, 2.9e-14, 1.2e-14, 2.2e-16, 3.3e-20, 9.2e-23))) and abs(kap/1e9/2.6e-79-1) < .01, ', '.join('%.2e' % x for x in val))
+over = lambda j, al: -(al+j*(2*al-1))                                         # t = k^j in the unit L: the scale is L (L^2/k)^over
+check('F7', [over(Fr(1, 2), Fr(*q)) for q in ((1, 5), (2, 9), (5, 22), (1, 4))] == [Fr(1, 10), Fr(1, 18), Fr(1, 22), 0] and [over(Fr(3, 4), Fr(*q)) for q in ((5, 22), (1, 4), (3, 10))] == [Fr(2, 11), Fr(1, 8), 0])
+control('F7', not over(Fr(1, 2), Fr(3, 10)) >= 0)
 print('G. z\' = z^2/2 + r')
 check('G1', 1+2*Fr(15, 16)**2-Fr(1, 16) >= Fr(26, 10) and 4/(1-1/2.6) < 6.6, '%.3f, %.2f' % (1+2*(15/16)**2-1/16, 4/(1-1/2.6)))
 def ricc(q, w=.4, h=1e-3):                                                   # r = -q (1/w) on [0, w) and -q after it

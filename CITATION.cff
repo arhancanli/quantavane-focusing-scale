@@ -6,8 +6,8 @@ authors:
     given-names: Arhan
     affiliation: Quantavane
     email: arhan@quantavane.com
-date-released: 2026-12-24
-version: "1.1"
+date-released: 2026-12-25
+version: "2.0"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-focusing-scale"
 preferred-citation:
@@ -81,3 +81,57 @@ references:
         given-names: Eleni-Alexandra
     year: 2026
     url: "https://arxiv.org/abs/2605.14798"
+  - type: article
+    title: "Averaged null energy condition in spacetimes with boundaries"
+    authors:
+      - family-names: Fewster
+        given-names: Christopher J.
+      - family-names: Olum
+        given-names: Ken D.
+      - family-names: Pfenning
+        given-names: Michael J.
+    year: 2007
+    url: "https://arxiv.org/abs/gr-qc/0609007"
+  - type: article
+    title: "Averaged null energy condition in a classical curved background"
+    authors:
+      - family-names: Kontou
+        given-names: Eleni-Alexandra
+      - family-names: Olum
+        given-names: Ken D.
+    year: 2013
+    url: "https://arxiv.org/abs/1212.2290"
+  - type: article
+    title: "Quantum inequality in spacetimes with small curvature"
+    authors:
+      - family-names: Kontou
+        given-names: Eleni-Alexandra
+      - family-names: Olum
+        given-names: Ken D.
+    year: 2015
+    url: "https://arxiv.org/abs/1410.0665"
+  - type: article
+    title: "Proof of the averaged null energy condition in a classical curved spacetime using a null-projected quantum inequality"
+    authors:
+      - family-names: Kontou
+        given-names: Eleni-Alexandra
+      - family-names: Olum
+        given-names: Ken D.
+    year: 2015
+    url: "https://arxiv.org/abs/1507.00297"
+  - type: article
+    title: "Absolute quantum energy inequalities in curved spacetime"
+    authors:
+      - family-names: Fewster
+        given-names: Christopher J.
+      - family-names: Smith
+        given-names: Calvin J.
+    year: 2008
+    url: "https://arxiv.org/abs/gr-qc/0702056"
+  - type: article
+    title: "Long sampling times at a wormhole throat: the quantum energy inequality decays as tau^-2"
+    authors:
+      - family-names: Rivera
+        given-names: Daniel J.
+    year: 2026
+    url: "https://doi.org/10.5281/zenodo.24575876"
