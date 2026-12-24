@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this paper or the program, please cite them as below."
+title: "The regularity scale of the focusing step in semiclassical gravity"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-focusing-scale"
+preferred-citation:
+  type: article
+  title: "The regularity scale of the focusing step in semiclassical gravity"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-focusing-scale"
+references:
+  - type: article
+    title: "Uniform quantum energy inequalities and incompleteness from trapped surfaces in semiclassical gravity"
+    authors:
+      - family-names: Canli
+        given-names: Arhan
+        affiliation: Quantavane
+    year: 2026
+    url: "https://github.com/arhancanli/quantavane-semiclassical-singularities"
+  - type: article
+    title: "Trapped spheres in exact solutions of the semiclassical Einstein equation with a regular centre"
+    authors:
+      - family-names: Canli
+        given-names: Arhan
+        affiliation: Quantavane
+    year: 2026
+    url: "https://github.com/arhancanli/quantavane-semiclassical-collapse"
+  - type: article
+    title: "(Anti-)evaporation of Schwarzschild-de Sitter black holes"
+    authors:
+      - family-names: Bousso
+        given-names: Raphael
+      - family-names: Hawking
+        given-names: Stephen W.
+    year: 1998
+    url: "https://arxiv.org/abs/hep-th/9709224"
+  - type: article
+    title: "The sufficiently trapped surface"
+    authors:
+      - family-names: Kontou
+        given-names: Eleni-Alexandra
+    year: 2026
+    url: "https://arxiv.org/abs/2605.14798"

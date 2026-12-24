@@ -1,0 +1,245 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=1.9cm,top=1.5cm,bottom=1.6cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{quoted}{Theorem D}
+\newcommand{\R}{\mathbb R}\newcommand{\eps}{\varepsilon}\newcommand{\Riem}{\operatorname{Riem}}
+\newcommand{\half}{\tfrac12}\newcommand{\bb}{\bar\beta}\newcommand{\av}[1]{\langle #1\rangle}\newcommand{\p}{\partial}
+\newcommand{\re}{{\rm Re}\,}\newcommand{\Om}{\Omega}\newcommand{\ds}{d\sigma^2}\newcommand{\lO}{\log\Omega}
+\newcommand{\ThD}{\cite[Theorem~5]{C}}
+\emergencystretch=1.5em
+\AtBeginDocument{\setlength{\abovedisplayskip}{5pt plus 2pt minus 2pt}\setlength{\belowdisplayskip}{5pt plus 2pt minus 2pt}\setlength{\abovedisplayshortskip}{2pt plus 2pt}\setlength{\belowdisplayshortskip}{3pt plus 2pt minus 1pt}}
+\title{\vspace{-8mm}The regularity scale of the focusing step\\in semiclassical gravity}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, 24 December 2026, version 1.0}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+If $R_{ab}k^ak^b\ge0$ for all null $k$, a negative expansion of a family of light rays stays negative until a focal point. Quantum fields violate this condition, and the step can fail. We ask on which length scale $L$ a solution of the semiclassical Einstein equation, with free massless fields in a Hadamard state, has to be regular along a light ray so that the step holds. Let the expansion at the start be at most $-\theta_0<0$, and let $\kappa\theta_0^2$ be small, where $\kappa=GN$ and $N$ is the number of fields. Up to logarithms $L\ge C\kappa^{1/5}\theta_0^{-3/5}$ suffices; with a transversal Killing field that is bounded on this scale, $L\ge C\kappa^{1/4}\theta_0^{-1/2}$ suffices. $L\ge C\kappa^{1/3}\theta_0^{-1/3}$ does not suffice, for any $C$: there are solutions near the horizon of a Schwarzschild black hole, with $\Lambda=0$, and near the Nariai metric, in which the light from a trapped sphere begins to spread before any focal point. Near the Nariai metric the mechanism is due to Bousso and Hawking (1997). These trapped spheres are nearly marginal: in units of their radius $\theta_0$ is of the order $\kappa$. The existence of the solutions is quoted from another paper of ours. The statement concerns one local step of an argument and not singularities: it neither contradicts nor limits our singularity theorems, in which the exponents $1/5$ and, in spherical symmetry, $2/9$ occur.
+\end{abstract}
+
+\section{Introduction}
+\subsection{The question}\label{question}
+Along a null geodesic $\gamma$ normal to a spacelike surface $S$ the expansion $\theta$ of the null geodesics normal to $S$ near $\gamma$ satisfies
+\begin{equation}\theta'=-\half\theta^2-|\sigma|^2-R_{ab}\gamma'^a\gamma'^b .\label{ray}\end{equation}
+Let $\gamma$ be defined on $[0,\lambda_1]$, $\gamma(0)\in S$, and let $\theta(0)\le-\theta_0<0$. The \emph{focusing step} is the conclusion
+\begin{equation}\theta\le-\half\theta_0\quad\mbox{on }[0,\lambda_1]\mbox{, as long as no focal point of $S$ has been reached on }\gamma .\label{F}\end{equation}
+\emph{The simplest cases.} If $R_{ab}k^ak^b\ge0$ for null $k$, for example without quantum fields, \eqref{F} holds by \eqref{ray} for every metric, whatever its scale. In Minkowski space with the vacuum the light that goes inwards from a sphere of radius $r_0$ at rest has $\theta_0=2/r_0$, and its focal point is the centre, at the affine length $2/\theta_0$. So there is a question only if quantum fields make $R_{ab}\gamma'^a\gamma'^b$ negative somewhere on $\gamma$. In semiclassical gravity ``a trapped surface alone is no longer sufficient to ensure geodesic focusing'' (Kontou \cite{Kon}). In \cite{I} we proved singularity theorems without the condition for spacetimes that are regular on a certain scale. Here we ask for the step \eqref{F} alone: \emph{on which scale must a solution be regular along $\gamma$ so that \eqref{F} holds?}
+
+\subsection{Setting}\label{setting}
+Units are $\hbar=c=1$, the signature is $(+,-,-,-)$, and the sign of $R_{ab}$ is such that the null convergence condition reads $R_{ab}k^ak^b\ge0$. A \emph{solution} is a globally hyperbolic spacetime $(M,g)$ of dimension four with a Hadamard state $\omega$ of $n_s$ massless minimally coupled scalar fields and $n_v$ Maxwell fields, all free, $N=n_s+2n_v\ge1$, such that for some $\Lambda\in\R$
+\begin{equation}G_{ab}+\Lambda g_{ab}=8\pi G\,\av{T_{ab}}_\omega\label{see}\end{equation}
+in all components and without a remainder. In this signature de Sitter space has $\Lambda<0$. $\av{T_{ab}}_\omega$ is formed by point splitting \cite{HW1,HW2}. It is unique up to $N(c_3I_{ab}+c_4J_{ab})$, where $I_{ab},J_{ab}$ come from the actions $\int R^2$, $\int R_{ab}R^{ab}$, and up to a length $\ell_0$ in the logarithm. So $c_3,c_4,\ell_0$ are constants per field, arbitrary but fixed. Let
+\[\kappa=GN,\quad\beta(\rho)=1+|c_3|+|c_4|+|\log(\rho/\ell_0)|,\quad\bb=1+|c_3|+|c_4|+|\log(\ell_0^2/\kappa)|+|\log(\theta_0\ell_0)| ,\]
+so $\beta(\rho)\le\bb$ for $\kappa^{1/2}\le\rho\le1/\theta_0$. For $N=1$ one has $\kappa=2.6\times10^{-70}\,{\rm m}^2$.
+
+\emph{Regularity scale} \cite[Section~1.2]{I}. Let $u$ be a unit timelike future vector at $p\in M$, and $B_r=\{|y|<r\}\subset\R^4$. $(p,u)$ is regular on the scale $\rho$ if there is a chart $E:B_2\to M$ with $E(0)=p$, $dE_0(e_0)=\rho u$, in which (R1) $h=\rho^{-2}E^*g-\eta$ satisfies $h(0)=0$, $\|h\|_{C^{m_1}(B_2)}\le\delta_2$, and (R2) each causal curve of $M$ with both ends in $E(B_{3/5})$ stays in $E(B_2)$. $L(p,u)$ is the supremum of these scales; $(p,u)$ is regular on each smaller scale. In Minkowski space $L=\infty$. If the curvature at $p$ is of the order $\ell^{-2}$, then $L\le{\rm const}\cdot\ell$. The universal numbers $m_1,\delta_2$ are not computed. (They serve for finitely many sampling functions; we include those of Section~\ref{foc}.)
+
+For $S,\gamma$ as above let $u_0$ be a unit timelike future vector at $\gamma(0)$ with $g(\gamma'(0),u_0)=1$, and $u_\lambda$ its parallel transport to $\gamma(\lambda)$. $S$ need not be closed. It is \emph{trapped} if both future null expansions are negative.
+
+\subsection{Results}\label{results}
+\begin{theorem}[A scale that suffices]\label{T1}Let $\theta(0)\le-\theta_0<0$ in a solution, with scalar and Maxwell fields.\\
+{\rm(a)} There are universal $c,C>0$ such that, if $\kappa\theta_0^2\bb^4\le c$ and
+\begin{equation}L(\gamma(\lambda),u_\lambda)\ \ge\ C\,\bb^{3/10}\,\kappa^{1/5}\theta_0^{-3/5}\qquad(0\le\lambda\le\lambda_1),\label{fifth}\end{equation}
+then $\theta\le-\frac{15}{16}\theta_0$ on $[0,\lambda_1]$ as long as no focal point of $S$ has been reached on $\gamma$; and if $\lambda_1\ge7/\theta_0$, there is a focal point before $7/\theta_0$.\\
+{\rm(b)} For each $Z\ge1$ there are $c_Z,C_Z>0$ with the following property. Let $L>0$, $\beta_L=\beta(L)$, and $L(\gamma(\lambda),u_\lambda)\ge L$ for $0\le\lambda\le\lambda_1$. Let $\xi$ be a Killing field of $M$ with $g(\xi,\gamma')=1$, and $|\xi|\le Z$, $|\nabla\xi|\le Z/L$ at $\gamma(\lambda)$, $0\le\lambda\le\lambda_1$, in an orthonormal frame with $e_0=u_\lambda$. If $\kappa\theta_0^2\beta_L^4\le c_Z$ and
+\begin{equation}L\ \ge\ C_Z\,\beta_L^{1/2}\,\kappa^{1/4}\theta_0^{-1/2},\label{quarter}\end{equation}
+then the conclusion of {\rm(a)} holds. The state need not be invariant under the flow of $\xi$.\end{theorem}
+A static region away from its horizons has such a field for every $\gamma$, after a normalisation, and so has a homogeneous region if $\gamma'$ is not orthogonal to the orbits of the translations.
+
+For the examples we consider metrics $g=2\Om\,du\,dv-r^2\ds$ on $D\times S^2$, where $\Om,r>0$ are functions on a \emph{diamond} $D$, a product of two bounded open intervals, $\ds$ is the metric of the unit sphere, and $\p_u,\p_v$ are future directed. The spheres $\{(u,v)\}\times S^2$ are called orbits. For an orbit $S$ let $T_S$ be a rotation invariant unit timelike future field along $S$, and let the null normals $k_+$, a multiple of $\p_v$, and $k_-$, a multiple of $\p_u$, satisfy $g(k_\pm,T_S)=1$; $k_+$ is called outgoing. $\theta_\pm=2k_\pm(r)/r$ are the expansions of $S$.
+
+\begin{theorem}[A scale that does not suffice]\label{cone}There is a universal $c_1>0$, and for each $C\ge1$ there are $b,c>0$, which may differ in the two cases below, with the following property. Let $c_3,c_4\in\R$, $\ell_0,\ell>0$, $N\ge1$ and $G>0$ with $\kappa\beta(\ell)^2\le c\,\ell^2$. In each of the two cases\\
+{\rm(H)} $\Lambda=0$, and $g_0$ is the Kruskal metric with the horizon radius $\ell$,\\
+{\rm(N)} $\Lambda=-\ell^{-2}$, and $g_0$ is the Nariai metric, in which all orbits have the radius $\ell$,\\
+there is a solution with $N$ scalar fields on a neighbourhood $D\times S^2$ of an orbit of $g_0$, with a spherically symmetric metric; $D$ does not depend on $C,N,G$ in units of $\ell$, and in the case {\rm(H)} the orbit lies on the future horizon. For fixed $C$ and $\ell$ the metrics converge to $g_0$ in $C^\infty(\overline D)$ for $\kappa\beta(\ell)^2\to0$. There is a trapped orbit $S$ in $D\times S^2$ such that:\\
+{\rm(i)} In {\rm(H)} $\theta_+=-\theta_0$ and $\theta_-\le-\theta_0$, in {\rm(N)} $\theta_+=\theta_-=-\theta_0$, and $\half b\le\theta_0\ell^3/\kappa\le2b$.\\
+{\rm(ii)} On the outgoing null geodesics $\gamma$ normal to $S$, in {\rm(N)} also on the ingoing ones, the expansion is positive at some affine parameter $\lambda_2\le\half c_1\ell$, and there is no focal point on $[0,\lambda_2]$.\\
+{\rm(iii)} $L(\gamma(\lambda),u_\lambda)\ge c_1\ell\ge C\,\kappa^{1/3}\theta_0^{-1/3}$ on $[0,\lambda_2]$, with $u_0=T_S$.\end{theorem}
+
+\begin{corollary}[The exponent]\label{exp}Fix $\kappa,c_3,c_4,\ell_0$. For $\alpha\ge0$ say that \emph{the focusing step holds with the exponent $\alpha$} if there are $c,C,m>0$ such that \eqref{F} holds for all solutions with these constants, all $\Lambda,S,\gamma,u_0$ and all $\theta_0>0$ with $\theta(0)\le-\theta_0$, $\kappa\theta_0^2\bb^4\le c$ and
+\begin{equation}L(\gamma(\lambda),u_\lambda)\ \ge\ C\,\bb^m\,\theta_0^{-1}(\kappa\theta_0^2)^\alpha\qquad(0\le\lambda\le\lambda_1).\label{alpha}\end{equation}
+The set of these $\alpha$ is an interval that contains $0$, and its supremum $\alpha_*$ satisfies $\frac15\le\alpha_*\le\frac13$. The same holds if only solutions with $\Lambda=0$, scalar fields, a spherically symmetric metric, an orbit $S$ and $u_0=T_S$ are admitted.\end{corollary}
+
+\subsection{What the exponent means}\label{mean}
+Apart from the numbers in $\bb$ there are two dimensionless numbers, $\kappa\theta_0^2$ and $L\theta_0$, and a hypothesis $L\ge C\theta_0^{-1}(\kappa\theta_0^2)^\alpha$ is a region in their plane; for a larger $\alpha$ the region is larger and the hypothesis weaker. With a suitable power of $\bb$ as a factor it gives \eqref{F} for $\alpha\le\frac15$; for $\alpha>\frac13$ there are solutions in which \eqref{F} fails, whatever the power. At $\alpha=\frac13$ it fails for each $C$ without such a factor. The rest is not decided here. For solutions with a Killing field as in Theorem~\ref{T1}(b), with $Z$ fixed, $\frac14$ takes the place of $\frac15$. Theorem~\ref{cone} gives no upper bound for this class: the Killing fields that its solutions have by construction are the rotations, and for these $g(\xi,\gamma')=0$.
+
+\emph{The exponent belongs to a step of a method.} $\alpha_*$ is about the sign of $\theta$ along the ray. It is not a critical exponent of a singularity theorem.
+
+\emph{Nearly marginal spheres.} In Theorem~\ref{cone} $\theta_0$ is tiny: for one field and $\ell=1$\,km about $b\times2.6\times10^{-79}$ per metre, up to a factor of two. For a sphere with $\theta_0\sim1/\ell$ in a region that is regular on a scale of order $\ell$ \eqref{fifth} holds if $\kappa/\ell^2$ is small enough, and the focusing step is true.
+
+\subsection{Comparison with the singularity theorems: $1/5$, $2/9$, $1/4$, $1/3$}\label{comp}
+We compare with version 3.3 of \cite{I}. All scales have the form $\theta_0^{-1}(\kappa\theta_0^2)^\alpha$, up to constants and logarithms.
+\begin{center}\small\begin{tabular}{@{}l@{\quad}p{8.6cm}@{\quad}p{5cm}@{}}
+$\alpha$ and scale&where, and for which solutions&what is concluded\\\hline
+$\frac15$: $\kappa^{1/5}\theta_0^{-3/5}$&\cite[Theorem~1]{I}: $S$ closed, trapped; Cauchy surface not compact&scale not kept, or incompleteness\\
+$\frac15$: the same&Theorem~\ref{T1}(a): all solutions&\eqref{F}\\
+$\frac29$: $\kappa^{2/9}\theta_0^{-5/9}$&\cite[Theorem~40]{I}: scalar, spherically symmetric, conditions on $r$&the ray is shorter than $C_1/\theta_0$\\
+$\frac14$: $\kappa^{1/4}\theta_0^{-1/2}$&Theorem~\ref{T1}(b): a transversal Killing field&\eqref{F}\\
+$\frac13$: $\kappa^{1/3}\theta_0^{-1/3}$&Theorem~\ref{cone}: examples&does not suffice for \eqref{F}
+\end{tabular}\end{center}
+For $\kappa=2.6\times10^{-70}\,{\rm m}^2$ and $1/\theta_0=3$\,km the four powers are $1.5\times10^{-12}$, $2.9\times10^{-14}$, $2.2\times10^{-16}$ and $9.2\times10^{-23}$\,m; the constants, which are not known, and the powers of $\bb$ are left out.
+
+\emph{There is no conflict.} (1) In Theorem~\ref{cone} $\theta_0$ is of the order $\kappa\ell^{-3}$, and up to factors that depend on $b$ and $\alpha$
+\begin{equation}\theta_0^{-1}(\kappa\theta_0^2)^\alpha\ \sim\ \ell\,\Bigl(\frac{\ell^2}\kappa\Bigr)^{1-3\alpha}.\label{size}\end{equation}
+For $\alpha=\frac15,\frac29,\frac14$ this is larger than $\ell$ by the powers $\frac25,\frac13,\frac14$ of the large number $\ell^2/\kappa$. The curvature is of the order $\ell^{-2}$, so $L$ is at most of the order $\ell$. Hence for small $\kappa/\ell^2$ these solutions do not satisfy the hypotheses of any of the statements with $\alpha<\frac13$. At $\alpha=\frac13$ the scale \eqref{size} is of the order $\ell$; this is where the number $\frac13$ comes from.
+
+(2) The value $\frac29$ does not raise the lower bound for $\alpha_*$. Theorem~40 of \cite{I} admits only scalar fields and spherical symmetry, and asks for $r\ge L_*$ and $|n(r)|\le Zr/L_*$ along the ray, where $L_*$ is its scale and $n$ the second radial null direction. Its conclusion is a different one, too: under these hypotheses the ray does not have the length $C_1/\theta_0$, by an average over this length. That $\theta$ stays below $-\half\theta_0$ on the way is not proved there, and we have not shown \eqref{F} with $\frac29$ for this class.
+
+(3) The value $\frac13$ is no upper bound for the exponents in Theorems~1 and 40 of \cite{I}. Both use averages over a length of order $1/\theta_0\sim\ell^3/\kappa$, and the solutions of Theorem~\ref{cone} have only a length of order $\ell$. So the best exponents there remain unknown, as it is said in \cite{I}.
+
+(4) In the solutions (H) $r$ is of the order $\ell$ and $n(r)$ is bounded. So for $\alpha>\frac13$ and small $\kappa/\ell^2$ they satisfy the two conditions on the radius, too, with the scale \eqref{alpha} in the place of $L_*$. In the class of Theorem~40 the bounds for the step \eqref{F} are therefore again $\frac15$ and $\frac13$.
+
+So no sentence on exponents in \cite{I} has to be changed. A proof that gets \eqref{F} from the scale alone, for rays of any length, cannot reach an exponent above $\frac13$. For a proof that uses more, a Killing field as in Theorem~\ref{T1}(b), a ray of the length $1/\theta_0$ or averages over this length, Theorem~\ref{cone} gives no such limit.
+
+\subsection{Why Theorem \ref{cone} holds, and what Bousso and Hawking have}\label{mech}
+In (H) the coordinate distance of $S$ from the horizon of $g_0$ tends to zero with $\kappa$, and $S$ lies just inside the sphere with $r_v=0$ on the same ingoing light ray. On $S$ the derivative $r_v$ is of order $-\kappa$, and a flux of negative energy of order $\kappa$ makes it positive. So the change of the geometry by the quantum matter has the same order as $\theta_0$, and it takes the light cone of $S$ out of the trapped region. In (N) all orbits of $g_0$ have the expansion zero. With $\ell=1$ and $r=1+\kappa\rho$ the equation gives to linear order
+\begin{equation}\rho_{vv}-(\log\Om_0)_v\,\rho_v=-4\pi E_{vv},\qquad\rho_{uu}-(\log\Om_0)_u\,\rho_u=-4\pi E_{uu},\qquad\rho_{uv}=\Om_0\,\rho+4\pi E_{uv},\label{linN}\end{equation}
+subscripts $u,v$ for derivatives, $E_{ab}$ the stress tensor per field. If $\rho_u,\rho_v$ start at negative values and $E_{uu},E_{vv}$ are negative, then both can become positive.
+
+In \cite[Section~4.4]{BH} Bousso and Hawking treat the Nariai solution with $N$ quantized scalar fields in the $s$-wave and large $N$ approximation, with an action in two dimensions and its trace anomaly. To linear order the spatial geometry ``is given a kind of `push' that corresponds to a perturbation in the radiation bath'', and the perturbation of the radius is unstable ``and leads to evaporation''. So the push by the radiation, and the classical instability of the Nariai metric \cite{GP,Bey} that carries the spheres away, are their mechanism. For what followed see \cite{NB,NO1,NO2,BuR}, for criticism \cite{Kol,STW}. Case (N) adds solutions of the full equation in dimension four, in all components, with Hadamard states, both light cones of a trapped sphere, and the statement on scales.
+
+\subsection{Earlier work}\label{early}
+\emph{Focusing with weaker conditions.} Focal points from lower bounds of averages, with Riccati lemmas, are in \cite{FG,FK,Kon}. Energy inequalities along orbits of isometries are in \cite{F00,FT}; in Theorem~\ref{T1}(b) not an orbit is used, but a piece of the light ray that is moved by the flow.
+
+\emph{Light that spreads again.} Trapped surfaces outside the event horizon of evaporating model metrics are in Hiscock \cite{His}, see \cite{Kon}. In the numerical solutions of Lowe and Thorlacius \cite{LT}, with an anomaly-induced action in four dimensions, the apparent horizon of an evaporating black hole recedes and then expands. In Parker and Fulling \cite{PF} a quantum field in a chosen state turns the contraction of a closed universe into an expansion. That a trapped region followed by an anti-trapped one requires a violation of the null convergence condition is shown from kinematics alone by Borissova, Liberati and Visser \cite{BLV}; how much negative energy along light rays a complete universe of Bianchi type I needs, by Zhang and Zhou \cite{ZZ}. In effective theories of gravity other than Einstein's, Liu and Soranidis \cite{LS} study when radiation of positive energy turns a trapped light ray back. The quantum expansion \cite{BFLW,Wall} of $S$ is not computed here.
+
+\emph{Solutions.} That the metric can be chosen and the state fitted to it is known for static metrics (Sanders \cite{San}) and for isotropic ones (Zschoche \cite{Zsch}); for spherically symmetric metrics we quote \cite{C}, where more earlier work is named. An example in which a trapped sphere forms is in \cite{C} and not here.
+
+\emph{Search.} On 24 December 2026 we read the titles of about 1300 records of INSPIRE (papers that cite \cite{BH,NB,NO1,NO2,BuR,FG,Wall,San,Zsch,Kon,Str} and thirty others, and papers on related topics), and made a few queries at DataCite and for names and descriptions of GitHub repositories. We did not find Theorems~\ref{T1}, \ref{cone} or Corollary~\ref{exp} there. Not searched were MathOverflow, Semantic Scholar, HAL, Zenodo and Hexagon themselves, the texts behind the titles, and most of the arXiv lists of the last weeks. We read \cite{BH,Kon,San,Zsch,Str} in part, and of \cite{Kol,STW,BLV,LS,LT,ZZ} the abstracts or summaries of them; the other works, except \cite{C,I}, are cited from search results or from memory. We make no statement on priority.
+
+\subsection{What is not shown}\label{not}
+\begin{itemize}\itemsep1pt
+\item We do not determine $\alpha_*$ between $\frac15$ and $\frac13$.
+\item Theorem~\ref{cone} is no counterexample to a singularity theorem, with any scale. Its regions are compact and cut off by hand, and nothing is said about later times, about an exterior or about evaporation.
+\item The metric and the state are fitted to each other; this is no initial value problem. The state is chosen for the purpose, and the negative energy is no Hawking radiation. According to \cite{STW} the anti-evaporation in \cite{BH} belongs to a state that is singular at the horizons; we do not know whether our states can be continued to these horizons.
+\item We do not show that solutions that arise from collapse are regular on one of these scales.
+\item No constant is computed, and neither is the number $m_1$ of derivatives in $L(p,u)$.
+\item The fields are free and massless, in Theorem~\ref{cone} scalar. The existence of its solutions rests on \cite{C}, which has not been peer reviewed.
+\end{itemize}
+
+\section{Proof of Theorem \ref{T1}}\label{foc}
+In this section $r$ is not a radius: $r=R_{ab}\gamma'^a\gamma'^b$. From \cite{I} we use Theorem~7, the quantum energy inequality in a chart on the scale $\rho$ along curves that are close to the time axis, with a causal vector field close to a constant one; Lemma~10, that $R_{ab}v^av^b\ge-C\rho^{-2}(\kappa/\rho^2)^{1/3}$ at $p$ for null $v$ with $g(u,v)=1$ if $\rho\le L(p,u)$ and $\kappa\beta(\rho)^3\le c\rho^2$; and Lemma~11, on boosted charts.
+\begin{lemma}\label{Ric}Let $z'\ge\half z^2+r$ on $[0,\lambda_1)$, $z(0)\ge\theta_0>0$ and
+\begin{equation}\int_{\lambda_a}^{\lambda_b}r\,d\lambda\ \ge\ -\frac{\theta_0}{80}\bigl(1+\theta_0(\lambda_b-\lambda_a)\bigr)\qquad(0\le\lambda_a<\lambda_b\le\lambda_1).\label{small}\end{equation}
+Then $z\ge\frac{15}{16}\theta_0$, and $z$ cannot be finite on all of $[0,6.6/\theta_0]$.\end{lemma}
+\begin{proof}Let $z(\lambda_a)\ge Y\ge\theta_0$. On $[\lambda_a,\lambda_a+4/Y]$ $z\ge Y-\frac{5\theta_0}{80}\ge\frac{15}{16}Y$, so $z(\lambda_a+4/Y)\ge Y+\half(\frac{15}{16})^2Y^2\cdot\frac4Y-\frac Y{16}\ge2.6\,Y$. Iterate, beginning with $Y=\theta_0$; the lengths add up to less than $\frac4{\theta_0}(1-\frac1{2.6})^{-1}=\frac{6.5}{\theta_0}$.\end{proof}
+By \eqref{ray} the lemma applies to $z=-\theta$, up to a focal point, where $z$ becomes infinite. So in both parts we have to prove \eqref{small}.
+
+\emph{Proof of} (a), with the error estimates of \cite[Section~3]{I} on arbitrary intervals. Let $L_0$ be the smaller one of $C\bb^{3/10}\kappa^{1/5}\theta_0^{-3/5}$ and $c''\bb^{-1/2}/\theta_0$. For each $\mathcal K$ we have, if $C$ is large and then $c$ small,
+\begin{equation}L_0\le c''\,\bb^{-1/2}/\theta_0,\qquad L_0^5\ge\mathcal K\,\bb^{3/2}\kappa\,\theta_0^{-3},\qquad\mbox{hence}\quad\kappa\bb^3\le\mathcal K^{-1}c''^3L_0^2 .\label{L0}\end{equation}
+Let $0<\delta<1$, $a=c'\bb^{-1/2}L_0$, $\sigma^2=\delta\theta_0L_0^3\bb^{-1/2}$, $b=\sigma^2/2a$, with a small universal $c'$ and $c''\le2c'^2$. Then $b\le a$, and $\sigma^2\ge\kappa$ if $\mathcal K$ is large. Let $n$ be the null vector with $u_\lambda=\half\gamma'+n$, $\Psi(\lambda,\mu)=\exp_{\gamma(\lambda)}(\mu n)$, $K$ the parallel transport of $\gamma'$ along $\mu\mapsto\Psi(\lambda,\mu)$, and $r(\lambda,\mu)=R_{ab}K^aK^b$ at $\Psi(\lambda,\mu)$. By Lemma~11 of \cite{I} normal coordinates at $\gamma(\lambda_0)$ with $e_0=(a\gamma'+bn)/\sigma$ are a chart on the scale $\sigma$ that is $Ca^2/L_0^2$-close to the Minkowski metric, and $s\mapsto\Psi(\lambda_0+as,bs)$ is $Ca^2/L_0^2$-close to its time axis. As $(a/L_0)^2\beta(\sigma)\le c'^2$, Theorem~7 of \cite{I} gives for a fixed even $\chi\in C_c^\infty((-\frac14,\frac14))$, $\int\chi^2=1$,
+\begin{equation}\int\chi(s)^2\,r(\lambda_0+as,bs)\,ds\ \ge\ -\frac{C\kappa}{a^2\sigma^2}\qquad\mbox{if }\ [\lambda_0-\tfrac a4,\lambda_0+\tfrac a4]\subset[0,\lambda_1].\label{win}\end{equation}
+Let $\Delta=\lambda_b-\lambda_a\le1/\theta_0$. If $\Delta\ge2a$, integrate \eqref{win} over $\lambda_0\in[\lambda_a+a,\lambda_b-a]$ and use $r(\lambda,bs)=r(\lambda,0)+bs\,\p_\mu r(\lambda,0)+O(b^2L_0^{-4})$, $|\p_\mu r|\le CL_0^{-3}$. The leading term is $\int f_1\,r(\lambda,0)\,d\lambda$, $f_1(\lambda)=\int\chi(s)^2\,1[\lambda_a+a\le\lambda-as\le\lambda_b-a]\,ds$. The function $1_{[\lambda_a,\lambda_b]}-f_1$ has values in $[0,1]$ and support in two intervals of length $\frac54a$, where we use Lemma~10 of \cite{I}. The linear term is $\int\p_\mu r(\lambda,0)\,q(\lambda)\,d\lambda$, $q=b\int s\chi(s)^2\,1[\dots]ds$. Because $\int s\chi^2=0$, $q$ vanishes except on two intervals of length $\half a$, and $|q|\le b$. So
+\begin{align*}\int_{\lambda_a}^{\lambda_b}r\,d\lambda&\ge-C\Bigl[\frac{\kappa\Delta}{a^2\sigma^2}+\frac{\sigma^2}{L_0^3}+\frac{b^2\Delta}{L_0^4}+\frac a{L_0^2}\Bigl(\frac\kappa{L_0^2}\Bigr)^{1/3}\Bigr]\ \ge\ -C\theta_0\Bigl[\frac1{\delta\mathcal K}+\delta+\delta^2+\mathcal K^{-1/3}\Bigr]\end{align*}
+by $\Delta\le1/\theta_0$ and \eqref{L0}. If $\Delta<2a$, Lemma~10 of \cite{I} alone gives the last term. Choose $\delta$ small and then $\mathcal K$ large, such that the right-hand side is at least $-\theta_0/80$. A longer interval is a union of at most $\theta_0\Delta+1$ intervals of length at most $1/\theta_0$. This is \eqref{small}.
+
+\emph{Proof of} (b). In (a) the window leaves $\gamma$ in the direction $n$, and the variation of the curvature costs $b^2L^{-4}$. Now we leave $\gamma$ along isometries, and this error does not occur. Here $\hat c$ (small) and $C$ may depend on $Z$.
+
+\emph{Windows.} Fix $\lambda_0$, $p=\gamma(\lambda_0)$, $k=\gamma'(\lambda_0)$, $u=u_{\lambda_0}$, and let $x$ be the normal coordinates at $p$ with $e_0=u$. By \cite[Section~2.3]{I} they exist on $|x|<c_0L$, there $|\nabla^j\Riem|\le CL^{-2-j}$ for $j\le m+2$ in the frames that are parallel along the rays, and $x/(qL)$, $q\le c_0/2$, is a chart on the scale $qL$ with (R2) and $\|h\|_{C^m(B_2)}\le Cq^2$; $m$ is the number of derivatives in Theorem~7 of \cite{I}. Along the rays from $p$ the pair $(\xi,L\nabla\xi)$ solves a linear equation, because $\nabla\nabla\xi$ is a contraction of $\Riem$ and $\xi$. So $|\nabla^j\xi|\le CL^{-j}$ on the ball for $j\le m+2$, by the bounds at $p$. Let $0<a\le a_0:=\hat c\,\beta_L^{-1/2}L$ and $b=a/Z^2$, let $\Phi$ be the local flow of $\xi$, and suppose $[\lambda_0-\frac a4,\lambda_0+\frac a4]\subset[0,\lambda_1]$. For $|y|\le\frac14$ let
+\[\mathsf c(y)=\Phi_{by}(\gamma(\lambda_0+ay)),\qquad V(y)=(\Phi_{by})_*\gamma'(\lambda_0+ay).\]
+These points and vectors satisfy $\mathsf c'=aV+b\,\xi(\mathsf c)$ and $DV/dy=b\,\nabla_V\xi$, since $\Phi$ maps geodesics to geodesics and $[\xi,\Phi_*\gamma']=0$; and $\mathsf c(0)=p$, $V(0)=k$. In the coordinates $x$ the Christoffel symbols are $O(|x|L^{-2})$. So the solution stays in $|x|\le Ca$, where everything is defined, and, with $m$ derivatives in $y$,
+\begin{equation}\mathsf c(y)=y\,X+O(a^2/L),\qquad V(y)=k+O(a/L),\qquad X=ak+b\,\xi(p).\label{curve}\end{equation}
+Because of $g(\xi,k)=1$, $\sigma^2:=g(X,X)=2ab+b^2g(\xi,\xi)$ lies between $2ab-b^2Z^2=a^2/Z^2$ and $3a^2/Z^2$. $e_0:=X/\sigma$ is a unit timelike vector, future directed because $g(e_0,k)=b/\sigma>0$, and $g(e_0,u)\le2Z$.
+
+\emph{The chart.} Let $y=x/\sigma$ in normal coordinates at $p$ with a frame that contains this $e_0$. The boost against $u$ is bounded, and $\sigma\le Ca$. So on $B_2$ the metric is $Ca^2/L^2$-close to the Minkowski metric in $C^m$. (R2): the set $|y|<\frac35$ lies in $|x|\le Ca$, so a causal curve with both ends in it stays in $|x|\le C'a$, by (R2) for the frame $u$. There the metric is nearly flat in the coordinates $y$, $y^0$ is monotone on the curve and the speed is at most $\frac{11}{10}$, so $|y|\le(0.6^2+1.26^2)^{1/2}<2$. By \eqref{curve} the curve is $Ca/L$-close to $(y,0,0,0)$ and $V/g(e_0,k)$ to a constant null vector $(1,\vec v)$, and $V$ is null. As $\beta(\sigma)\le\beta_L+C+|\log(a/L)|$, all smallness conditions of Theorem~7 of \cite{I} hold for $a\le a_0$, if $\hat c$ is small. With \eqref{see} it gives $\int\chi^2R_{ab}V^aV^b(\mathsf c(y))\,dy\ge-C\kappa\,g(e_0,k)^2\sigma^{-4}$. Now $\Phi$ is an isometry, so $R_{ab}V^aV^b(\mathsf c(y))=r(\lambda_0+ay)$, the value on $\gamma$. (The inequality is used for the given state along $\mathsf c$; only the metric is moved.) Hence, for finitely many fixed $\chi$,
+\begin{equation}\int\chi(y)^2\,r(\lambda_0+ay)\,dy\ \ge\ -C\kappa\,a^{-4}\qquad(0<a\le a_0).\label{kw}\end{equation}
+
+\emph{Sum.} We claim that, if $\kappa\beta_L^3\le\hat c'L^2$, for $0\le\lambda_a<\lambda_b\le\lambda_1$ and $\Delta=\lambda_b-\lambda_a$
+\begin{equation}\int_{\lambda_a}^{\lambda_b}r\,d\lambda\ \ge\ -C\Bigl[\beta_L^2\,\kappa\,\Delta\,L^{-4}+\kappa^{1/2}L^{-2}\Bigr].\label{K1}\end{equation}
+Let $\rho_*=\kappa^{1/6}L^{2/3}$; then $\rho_*\le a_0/6$. If $\Delta<3\rho_*$, Lemma~10 of \cite{I} gives $-C\rho_*L^{-2}(\kappa/L^2)^{1/3}=-C\kappa^{1/2}L^{-2}$. Let $\Delta\ge3\rho_*$ and $a=\min(a_0/6,\Delta/3)\ge\rho_*$. Choose the even $\chi$ with $\int\chi^2=1$ such that $\chi$ and $(1-\int_{-\infty}^s\chi^2)^{1/2}$ are smooth, as in \cite[Section~4]{I}, and define $f_1$ as in (a). By \eqref{kw} $\int f_1r\,d\lambda\ge-C\kappa a^{-4}\Delta$, which is at least $-C\kappa(\beta_L^2L^{-4}\Delta+\rho_*^{-3})$. The rest $1_{[\lambda_a,\lambda_b]}-f_1$ consists of two disjoint parts at the ends, near $\lambda_a$ equal to $g_0((\lambda-\lambda_a)/a)^2$ with a fixed smooth $g_0$, $g_0=1$ on $[0,\frac34]$, $g_0=0$ on $[\frac54,\infty)$, and mirrored near $\lambda_b$. Let $\varphi\in C_c^\infty((\half,2))$ with $\sum_{j\in\mathbb Z}\varphi(2^{-j}s)^2=1$ for $s>0$. The functions $\varphi(2^{-j}s)g_0(s)$, $s=(\lambda-\lambda_a)/a$, $j\le1$, have finitely many shapes and live in $[\lambda_a,\lambda_a+\frac54a]$, on intervals of length at most $\frac32\cdot2^ja$. For $2^ja\ge\rho_*$ use \eqref{kw} with the double length; the sum is at least $-C\kappa\sum(2^ja)^{-3}\ge-C\kappa\rho_*^{-3}=-C\kappa^{1/2}L^{-2}$. The others live in $[\lambda_a,\lambda_a+2\rho_*]$, and Lemma~10 of \cite{I} gives the same. This is \eqref{K1}.
+
+\emph{End.} From \eqref{quarter} and $\kappa\theta_0^2\beta_L^4\le c_Z$ we get $\kappa\beta_L^3\le c_Z^{1/2}\kappa^{1/2}\beta_L/\theta_0\le c_Z^{1/2}C_Z^{-2}L^2$. The two terms in \eqref{K1} are at most $C\theta_0^2\Delta/C_Z^4$ and $C\theta_0/C_Z^2$. For large $C_Z$ this is \eqref{small}.\qed
+
+\section{The tools for Theorem \ref{cone}}\label{tools}
+\subsection{Equations}
+Subscripts $u,v$ are derivatives. For $g=2\Om\,du\,dv-r^2\ds$ and a rotation invariant tensor $E_{ab}$ the equation $G_{ab}+\Lambda g_{ab}=8\pi E_{ab}$ contains
+\begin{equation}r_{uv}=-\frac{r_ur_v+\Om/2}r-\frac{\Lambda\Om r}2+4\pi rE_{uv},\quad r_{uu}-(\lO)_ur_u=-4\pi rE_{uu},\quad r_{vv}-(\lO)_vr_v=-4\pi rE_{vv},\label{met}\end{equation}
+and for null $k$ it gives $R_{ab}k^ak^b=8\pi E_{ab}k^ak^b$. On a radial null geodesic $u=$ const.\ an affine parameter satisfies $d\lambda=c\,\Om\,dv$ with constant $c$, the expansion of the light cone $\{u={\rm const.}\}$ is $\theta=2r_v/(c\,\Om r)$, a focal point is a zero of $r$, and by \eqref{met}
+\begin{equation}(r_v/\Om)_v=-4\pi(r/\Om)E_{vv} .\label{aff}\end{equation}
+
+\subsection{The theorem that is quoted}
+The following is the case of \ThD\ in which the classical scalar field is zero, for lengths measured in the unit in which $g_0$ is written.
+\begin{quoted}Let $\Lambda\in\R$, let $D_*$ be a diamond and $\Om_0,r_0>0$ smooth functions on $D_*$ such that $g_0=2\Om_0\,du\,dv-r_0^2\ds$ satisfies $G_{ab}+\Lambda g_{ab}=0$. Let $T^0_{ab}$ be the renormalised stress tensor of a rotation invariant quasi-free Hadamard state, with mean value zero, of one massless minimally coupled scalar field on $(D_*\times S^2,g_0)$. Let $D$ be a diamond with $\overline D\subset D_*$, and $\eps>0$. There are positive numbers $\kappa_1$ and $C_0,C_1,\dots$, which do not depend on $N,G,c_3,c_4,\ell_0$, such that for all $N\ge1$, $G>0$, $c_3,c_4\in\R$, $\ell_0>0$ with $\kappa\beta(1)^2\le\kappa_1$ there are smooth functions $\Om,r>0$ on $\overline D$ and a Hadamard state $\omega$ of $N$ massless minimally coupled scalar fields on $D\times S^2$ with the metric $g=2\Om\,du\,dv-r^2\ds$, such that \eqref{see} holds in all components,
+\[\|(\Om,r)-(\Om_0,r_0)\|_{C^i(\overline D)}\le C_i\,\kappa\beta(1)\ \mbox{ for each }i,\qquad|E_{ab}-T^0_{ab}|\le\eps\ \mbox{ on }\overline D,\qquad E_{ab}:=N^{-1}\av{T_{ab}}_\omega .\]
+Moreover, let $y_1\in\overline D$ be the past corner of $D$ and $a_1,a_2,a_3\in\R$. One can achieve that $r=r_0+\kappa a_1$, $r_u=(r_0)_u+\kappa a_2$ and $r_v=(r_0)_v+\kappa a_3$ at $y_1$; then $\kappa_1$ and the $C_i$ depend on $a_1,a_2,a_3$, too.\end{quoted}
+The last statement is used only in the case (N). In \cite{C} the bound with $\eps$ is stated for the fluctuations. A mean field $G^{-1/2}\phi$ with $\phi=O(\kappa\beta(1))$ adds to $E_{ab}$ a term $\kappa^{-1}O(\phi_u^2+\phi_v^2)=O(\kappa\beta(1)^2)$, which is small, too. $g_0$ is an Einstein metric of dimension four, so $I_{ab}=J_{ab}=0$, and $T^0$ does not depend on $c_3,c_4,\ell_0$. The proof of Theorem~D is not simpler for the two metrics that are needed here, so we do not repeat it.
+
+\subsection{States with negative energy along light rays}
+\begin{lemma}\label{neg}Let $D_*$ be a diamond, $g_0=2\Om_0\,du\,dv-r_0^2\ds$ a smooth Einstein metric on $D_*\times S^2$, $D_1$ a diamond with $\overline{D_1}\subset D_*$, and $y_0=(u_0,v_0)\in D_1$ (here $u_0$ is a number, not a vector). There are $c>0$ and $l_0$ such that for each integer $l\ge l_0$ there is a rotation invariant quasi-free Hadamard state with mean value zero of one massless field on $(D_1\times S^2,g_0)$, whose stress tensor $T$ satisfies $T_{vv}\le-c\,l^2$ for $u=u_0$, $|v-v_0|\le c/l$, and $T_{uu}\le-c\,l^2$ for $v=v_0$, $|u-u_0|\le c/l$.\end{lemma}
+\begin{proof}\emph{A static past.} Let $t=(u+v)/\sqrt2$, $x=(v-u)/\sqrt2$, and let $(\Om_1,r_1)$ be positive smooth functions on $\R^2$ that are $(\Om_0,r_0)$ on $D_1$ and $1$ outside a compact set. Let the graph $t=s(x)$, $|s'|<1$, contain a Cauchy surface of $D_1$ that passes shortly before $y_0$, with $s$ constant near the coordinate $x_0$ of $y_0$. Let $\eta$ be smooth, $\eta=0$ on $(-\infty,-1]$, $\eta=1$ on $[0,\infty)$. For small $d>0$ we replace $(\Om_1,r_1)$ by $1+\eta(\frac{t-s(x)}d)(\Om_1-1,r_1-1)$ and add the potential $\mu^2(1-\eta)$, $\mu>0$, to the wave operator. For $t\ge s(x)$ nothing has changed; for $t\le s(x)-d$ we have a massive field in the static metric $dt^2-dx^2-\ds$. Its ground state gives a rotation invariant quasi-free Hadamard state $W_{\rm in}$. Restricted to a neighbourhood of the Cauchy surface in $\{t\ge s(x)\}$ and continued with $g_0$ it is a state of the massless field on $D_1\times S^2$. Its stress tensor does not depend on $l$.
+
+\emph{Packets.} Let $\lambda=(l(l+1))^{1/2}$. For $\phi=\psi Y_{lm}/r$ the equation is $\psi_{uv}+(\frac{\lambda^2\Om}{2r^2}+U)\psi=0$, $U$ independent of $l$. In the static region superpose $e^{ipx-iwt}$, $w=(p^2+\lambda^2+\mu^2)^{1/2}$, with a fixed smooth function of $p$, such that $f_m=\psi Y_{lm}/r$ has symplectic norm one. There $\psi=\lambda^{-1/2}e^{-i\lambda t}(A+O(1/\lambda))$ on bounded sets, with all derivatives, and by geometric optics
+\begin{equation}\psi=\lambda^{-1/2}e^{-i\lambda\mathsf S}\bigl(A+O(1/\lambda)\bigr),\qquad2\,\mathsf S_u\mathsf S_v=\Om/r^2,\quad\mathsf S_u,\mathsf S_v>0,\qquad\mathsf S=t\mbox{ in the static region},\label{geo}\end{equation}
+as long as there is no caustic. Near $x_0$ the $x$-derivatives of the interpolated metric are bounded for $d\to0$, so the time until a caustic can form has a positive lower bound. Hence \eqref{geo} holds near $y_0$ with $A(y_0)\ne0$, if the Cauchy surface passes close enough to $y_0$, $d$ is small, and the packet is placed on the ray that hits $y_0$.
+
+\emph{Squeezing.} With real $Y_{lm}$ let
+\[W=W_{\rm in}+\sum_{m=-l}^l\bigl\{2\sinh^2\!1\ \re f_m(x)\overline{f_m(x')}-2\sinh1\cosh1\ \re\bigl(e^{2i\alpha}f_m(x)f_m(x')\bigr)\bigr\} .\]
+This is the state in which the $2l+1$ orthonormal modes $f_m$ are squeezed: positive, rotation invariant, quasi-free, and $W-W_{\rm in}$ is smooth. Let $e^{2i\alpha}\psi^2=-|\psi|^2$ at $y_0$. At a point where $\mathsf S=\mathsf S(y_0)+\delta$ the sums $\sum_mf_m^2$, $\sum_m|f_m|^2$ and their derivatives give the change of $T_{vv}=\av{\phi_v^2}$
+\begin{equation}\frac{(2l+1)\lambda^2|\psi|^2}{4\pi r^2}\,\mathsf S_v^2\,\bigl\{2\sinh^2\!1-2\sinh1\cosh1\,\cos(2\lambda\delta)+O(1/\lambda)\bigr\} .\label{brace}\end{equation}
+For $\delta=0$ the brace is $-(1-e^{-2})+O(1/\lambda)$, and it stays below half of this value as long as $|\lambda\delta|\le c$; the same holds for $T_{uu}$ with $\mathsf S_u$. As $|\psi|^2\ge c'/\lambda$ near $y_0$, the factor in front is at least $c\,l^2$, and beats the fixed tensor of $W_{\rm in}$.\end{proof}
+
+\section{Proofs of Theorem \ref{cone} and Corollary \ref{exp}}\label{pcone}
+We use units with $\ell=1$; for general $\ell$ the numbers $\kappa,\theta_0,\Lambda,\ell_0$ become $\kappa/\ell^2,\theta_0\ell,\Lambda\ell^2,\ell_0/\ell$, and $c_3,c_4$ do not change. In (H) $\Om_0=\frac2re^{-r}$ with $uv=(1-r)e^r$, $\Lambda=0$; the future horizon is $u=0$, $v>0$, the region $u,v>0$ is the interior, and $y_0=(0,1)$. In (N) $\Om_0=2/(u+v)^2$ for $u+v<0$, $r_0=1$, $\Lambda=-1$, and $y_0=(-1,-1)$. ($u+v=-\sqrt2\,e^{-t'}$ gives the form $dt'^2-e^{2t'}dx^2-\ds$.) Both satisfy $G_{ab}+\Lambda g_{ab}=0$. In both cases $D\ni y_0$ is a fixed small diamond. ``For small $\kappa$'' means: if $\kappa\beta(1)^2$ is below a number that depends on $l$ (defined below) only.
+
+\emph{Regularity.} On these metrics $t=(u+v)/\sqrt2$ is monotone on causal curves, and there $|dx/dt|\le1$ and the speed along the sphere is bounded by $\Om,r$. So a causal curve with both ends in a small normal chart does not leave a slightly larger one, and (R1), (R2) hold on some scale $2c_1$ for all $(p,u)$, $p$ near $y_0$, $u$ in a compact set of unit vectors, in the metric $g_0$, and on the scale $c_1$ for all metrics on $D\times S^2$ that are close to it in $C^{i}$ for a certain $i$. The vectors $u_\lambda$ below lie in such a set, since $T_S$ will be close to $(\p_u+\p_v)/\sqrt{2\Om_0}$ up to a boost by a factor in $[\half,2]$, and parallel transport over a bounded length is a bounded boost. So $L(\gamma(\lambda),u_\lambda)\ge c_1$ with a universal $c_1$, for small $\kappa$ and $\lambda\le\half c_1$, where we decrease $c_1$ such that these $\gamma$ stay in $D$.
+
+\emph{The solutions.} Let $c$ be the constant of Lemma~\ref{neg} for $y_0$ (we may take the same in both cases), $l$ a large integer, and $T^0$ the tensor of the state in this lemma, on a diamond $D_1$ with $\overline D\subset D_1$ that takes the place of $D_*$ in Theorem D. Constants $C',c',\dots$ do not depend on $l$. Let $\vartheta=c_5l$ and $\eps=c_6l$ with small numbers $c_5>0$ and $c_6>0$, chosen in this order, and $l$ so large that $\eps\le\half c\,l^2$. We apply Theorem D. The tensor $E$ of its solutions satisfies $E_{vv}\le-\half c\,l^2$ on $\{u=u_0,\,0\le v-v_0\le c/l\}$ and $E_{uu}\le-\half c\,l^2$ on $\{v=v_0,\,0\le u-u_0\le c/l\}$. In \eqref{met} and \eqref{aff} $\kappa E_{ab}$ takes the place of $E_{ab}$.
+
+(H) For $\kappa\beta(1)\to0$ the function $r_v(\cdot,1)$ converges in $C^1$ to the one of $g_0$, which vanishes at $u=0$ with the derivative $-\half\Om_0/r_0<0$. So for small $\kappa$ there is $u_S$ with $r_v(u_S,1)=-\vartheta\kappa$, and $u_S\to0$. Let $S$ be the orbit at $(u_S,1)$. $r_u(S)$ is close to its value $-e^{-1}$ for $g_0$. For small $\kappa$ the bound of $E_{vv}$ holds on $u=u_S$ with $\frac14c\,l^2$ in the place of $\half c\,l^2$, because $T^0$ is continuous.
+
+(N) Let $r=1+\kappa\rho$. With $\Lambda=-1$ \eqref{met} is
+\begin{equation}\rho_{uv}=\Om\,\rho\,\frac{1+\kappa\rho/2}{1+\kappa\rho}-\frac{\kappa\rho_u\rho_v}r+4\pi rE_{uv},\quad\rho_{uu}=(\lO)_u\rho_u-4\pi rE_{uu},\quad\rho_{vv}=(\lO)_v\rho_v-4\pi rE_{vv}.\label{rho}\end{equation}
+Along each line $u=$ const.\ or $v=$ const.\ these are ordinary differential equations for $(\rho,\rho_u,\rho_v)$. For $\kappa=0$, $\Om=\Om_0$ and $E=T^0$ they are the linear equations \eqref{linN}. We go from $y_1$ to $y_0$ along one line of each kind. For the linear equations the map from the values $(a_1,a_2,a_3)$ of $(\rho,\rho_u,\rho_v)$ at $y_1$ to those at $y_0$ is affine and bijective, so we can choose $(a_1,a_2,a_3)$, depending on $T^0$, $\vartheta$ and $D$ only, such that it gives $(0,-\vartheta,-\vartheta)$. By Gronwall's lemma the values at $y_0$ for the solution of Theorem D with these $a_i$ differ from this by at most $C'\eps$ and a term that tends to $0$ with $\kappa\beta(1)$, where $C'$ depends only on $\Om_0$ and $D$. Let $c_6\le c_5/8C'$. Then for small $\kappa$ $r_u$ and $r_v$ lie between $-\frac54\vartheta\kappa$ and $-\frac34\vartheta\kappa$ at $y_0$. Let $S$ be the orbit at $y_0$.
+
+In both cases $S$ is trapped for small $\kappa$. For $T_S=(\p_u+\p_v)/\sqrt{2\Om}$ one has $k_+=h\,\p_v$, $k_-=h\,\p_u$ with $h=\sqrt{2/\Om}$, $\theta_+=2hr_v/r$ and $\theta_-=2hr_u/r$. In (N) we change $T_S$ by a boost: we multiply $k_+$ by $(r_u/r_v)^{1/2}$ and $k_-$ by the inverse; this makes $\theta_+$ and $\theta_-$ equal. Let $\theta_0=-\theta_+$ and $b=2\vartheta\sqrt{2/\Om_0(y_0)}$. Then $\theta_0/\kappa\to b$ in (H), and in (N) it lies between $\frac34b$ and $\frac54b$ up to a factor that tends to $1$. This is (i).
+
+\emph{The light cones.} Integrate \eqref{aff} along the outgoing $\gamma$ from $S$ to $v=v_0+c/l$:
+\[\frac{r_v}\Om\Bigl(v_0+\frac cl\Bigr)\ \ge\ -C'\vartheta\kappa+4\pi\kappa\int\frac r\Om\,\frac{c\,l^2}4\,dv\ \ge\ \kappa\,l\,(c'-C'c_5)\ >\ 0,\]
+if $c_5$ is small. So $\theta>0$ there. The affine length is $\lambda_2\le C'/l\le\half c_1$ for large $l$, and there is no focal point, because $r>0$. In (N) the same holds with $u$ and $v$ exchanged. This is (ii). Finally $\kappa^{1/3}\theta_0^{-1/3}\le(2/b)^{1/3}\le C'l^{-1/3}$, which is at most $c_1/C$ if $l$ is large enough, depending on $C$. This is (iii). The order of choices is $c_1,c_5,c_6$, then $l$, the state, the $a_i$, and $\kappa$.\qed
+
+\emph{Proof of Corollary \ref{exp}.} As $\kappa\theta_0^2<1$ (we may take $c\le1$), \eqref{alpha} becomes stronger if $\alpha$ becomes smaller. So the set is an interval. $\alpha=\frac15$, $m=\frac3{10}$ is Theorem~\ref{T1}(a). Now let $\alpha>\frac13$ and $c,C,m$ be given. Take the solutions (H) of Theorem~\ref{cone}, with the constant $1$ there, for the given $\kappa,c_3,c_4,\ell_0$ and $\ell\to\infty$. Then $\kappa\beta(\ell)^2/\ell^2\to0$, $\theta_0$ lies between $\half b\kappa\ell^{-3}$ and $2b\kappa\ell^{-3}$, $\bb=O(\log\ell)$, $\kappa\theta_0^2\bb^4\to0$, and the right-hand side of \eqref{alpha} is $O((\log\ell)^m\ell^{3-6\alpha})=o(\ell)$, while $L(\gamma(\lambda),u_\lambda)\ge c_1\ell$ on $[0,\lambda_2]$. So all conditions hold for large $\ell$, but $\theta(\lambda_2)>0$. These solutions have all the properties named at the end of the corollary.\qed
+
+With a Killing field as in Theorem~\ref{T1}(b) and $Z$ fixed, $\alpha=\frac14$ and $m=\half$ are possible: for $C\ge1$ and $\kappa\theta_0^2\bb^4\le C^{-4}$ the right-hand side $L$ of \eqref{alpha} lies between $\kappa^{1/2}$ and $1/\theta_0$, so $\beta_L\le\bb$.
+
+\section*{Programs}
+The repository \url{https://github.com/arhancanli/quantavane-focusing-scale} contains one short program, \texttt{focusing.py}. It checks the powers, the two metrics of Section~\ref{pcone}, \eqref{rho} and the homogeneous solutions of \eqref{linN} with exact arithmetic, and Lemma~\ref{Ric} on examples, \eqref{aff} with a prescribed source and the numbers in Section~\ref{comp} with floating point numbers. Controls, that is, wrong statements, have to be rejected. No step of a proof rests on the program, and none of the solutions is computed by it.
+
+\section*{Statement on the use of artificial intelligence, and status}
+AI tools were used for assistance in all parts of this work: finding and writing the proofs, the program, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\footnotesize\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{Bey} F.~Beyer, Non-genericity of the Nariai solutions: I.\ Asymptotics and spatially homogeneous perturbations, Class.\ Quantum Grav.\ 26 (2009) 235015, arXiv:0902.2531.
+\bibitem{BLV} J.~Borissova, S.~Liberati, M.~Visser, Null geodesic defocusing in dynamical black-hole-to-white-hole transitions, Phys.\ Rev.\ D 114 (2026) 124010, arXiv:2606.22404.
+\bibitem{BFLW} R.~Bousso, Z.~Fisher, S.~Leichenauer, A.~C.~Wall, Quantum focusing conjecture, Phys.\ Rev.\ D 93 (2016) 064044, arXiv:1506.02669.
+\bibitem{BH} R.~Bousso, S.~W.~Hawking, (Anti-)evaporation of Schwarzschild--de~Sitter black holes, Phys.\ Rev.\ D 57 (1998) 2436, arXiv:hep-th/9709224.
+\bibitem{BuR} M.~Buri\'c, V.~Radovanovi\'c, Quantum corrections for anti-evaporating black hole, Phys.\ Rev.\ D 63 (2001) 044020, arXiv:hep-th/0007172.
+\bibitem{C} A.~Canli, Trapped spheres in exact solutions of the semiclassical Einstein equation with a regular centre, preprint, version 1.0 (December 2026), \url{https://github.com/arhancanli/quantavane-semiclassical-collapse}.
+\bibitem{I} A.~Canli, Uniform quantum energy inequalities and incompleteness from trapped surfaces in semiclassical gravity, preprint, version 3.3 (December 2026), \url{https://github.com/arhancanli/quantavane-semiclassical-singularities}.
+\bibitem{F00} C.~J.~Fewster, A general worldline quantum inequality, Class.\ Quantum Grav.\ 17 (2000) 1897, arXiv:gr-qc/9910060.
+\bibitem{FG} C.~J.~Fewster, G.~J.~Galloway, Singularity theorems from weakened energy conditions, Class.\ Quantum Grav.\ 28 (2011) 125009, arXiv:1012.6038.
+\bibitem{FK} C.~J.~Fewster, E.-A.~Kontou, A new derivation of singularity theorems with weakened energy hypotheses, Class.\ Quantum Grav.\ 37 (2020) 065010, arXiv:1907.13604.
+\bibitem{FT} C.~J.~Fewster, J.~Thompson, Quantum energy inequalities along stationary worldlines, Class.\ Quantum Grav.\ 40 (2023) 175008, arXiv:2301.01698.
+\bibitem{GP} P.~Ginsparg, M.~J.~Perry, Semiclassical perdurance of de~Sitter space, Nucl.\ Phys.\ B 222 (1983) 245.
+\bibitem{His} W.~A.~Hiscock, Models of evaporating black holes.\ I, Phys.\ Rev.\ D 23 (1981) 2813.
+\bibitem{HW1} S.~Hollands, R.~M.~Wald, Local Wick polynomials and time ordered products of quantum fields in curved spacetime, Commun.\ Math.\ Phys.\ 223 (2001) 289, arXiv:gr-qc/0103074.
+\bibitem{HW2} S.~Hollands, R.~M.~Wald, Conservation of the stress tensor in perturbative interacting quantum field theory in curved spacetimes, Rev.\ Math.\ Phys.\ 17 (2005) 227, arXiv:gr-qc/0404074.
+\bibitem{Kol} M.~Kolanowski, (Anti-)evaporation of Schwarzschild--de~Sitter black holes revisited, arXiv:1908.01716 (2019).
+\bibitem{Kon} E.-A.~Kontou, The sufficiently trapped surface, arXiv:2605.14798 (2026).
+\bibitem{LS} H.~Liu, I.~Soranidis, Radial null defocusing and local black hole-to-white hole transitions from positive energy radiation, arXiv:2612.30635 (2026).
+\bibitem{LT} D.~A.~Lowe, L.~Thorlacius, Back-reaction and the endpoint of black hole evaporation in four dimensions, arXiv:2612.39598 (2026).
+\bibitem{NB} J.~C.~Niemeyer, R.~Bousso, The nonlinear evolution of de~Sitter space instabilities, Phys.\ Rev.\ D 62 (2000) 023503, arXiv:gr-qc/0004004.
+\bibitem{NO1} S.~Nojiri, S.~D.~Odintsov, Effective action for conformal scalars and anti-evaporation of black holes, Int.\ J.\ Mod.\ Phys.\ A 14 (1999) 1293, arXiv:hep-th/9802160.
+\bibitem{NO2} S.~Nojiri, S.~D.~Odintsov, Quantum evolution of Schwarzschild--de~Sitter (Nariai) black holes, Phys.\ Rev.\ D 59 (1999) 044026, arXiv:hep-th/9804033.
+\bibitem{PF} L.~Parker, S.~A.~Fulling, Quantized matter fields and the avoidance of singularities in general relativity, Phys.\ Rev.\ D 7 (1973) 2357.
+\bibitem{San} K.~Sanders, Static symmetric solutions of the semi-classical Einstein--Klein--Gordon system, arXiv:2007.14311 (2020).
+\bibitem{STW} X.~Shi, G.~J.~Turiaci, C.-H.~Wu, The fate of nucleated black holes in de~Sitter quantum gravity, arXiv:2605.03015 (2026).
+\bibitem{Str} A.~Strohmaier, An analytic approach to the stress energy tensor in quantum field theory, arXiv:2508.00487 (2025).
+\bibitem{Wall} A.~C.~Wall, The generalized second law implies a quantum singularity theorem, Class.\ Quantum Grav.\ 30 (2013) 165003, arXiv:1010.5513.
+\bibitem{ZZ} A.~Zhang, Y.~Zhou, How much averaged null energy must an anisotropic bounce violate?, arXiv:2608.29556 (2026).
+\bibitem{Zsch} J.~Zschoche, The Chaplygin gas equation of state for the quantized free scalar field on cosmological spacetimes, Ann.\ Henri Poincar\'e 15 (2014) 1285, arXiv:1303.4992.
+\end{thebibliography}
+\end{document}
