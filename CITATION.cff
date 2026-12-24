@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this paper or the program, please cite them as below."
+message: "If you use this paper or the programs, please cite them as below."
 title: "The regularity scale of the focusing step in semiclassical gravity"
 authors:
   - family-names: Canli
@@ -7,7 +7,7 @@ authors:
     affiliation: Quantavane
     email: arhan@quantavane.com
 date-released: 2026-12-24
-version: "1.0"
+version: "1.1"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-focusing-scale"
 preferred-citation:
@@ -20,6 +20,35 @@ preferred-citation:
   year: 2026
   url: "https://github.com/arhancanli/quantavane-focusing-scale"
 references:
+  - type: article
+    title: "Null energy conditions in quantum field theory"
+    authors:
+      - family-names: Fewster
+        given-names: Christopher J.
+      - family-names: Roman
+        given-names: Thomas A.
+    year: 2003
+    url: "https://arxiv.org/abs/gr-qc/0209036"
+  - type: article
+    title: "The smeared null energy condition"
+    authors:
+      - family-names: Freivogel
+        given-names: Ben
+      - family-names: Krommydas
+        given-names: Dimitrios
+    year: 2018
+    url: "https://arxiv.org/abs/1807.03808"
+  - type: article
+    title: "The double smeared null energy condition"
+    authors:
+      - family-names: Fliss
+        given-names: Jackson R.
+      - family-names: Freivogel
+        given-names: Ben
+      - family-names: Kontou
+        given-names: Eleni-Alexandra
+    year: 2023
+    url: "https://arxiv.org/abs/2111.05772"
   - type: article
     title: "Uniform quantum energy inequalities and incompleteness from trapped surfaces in semiclassical gravity"
     authors:
