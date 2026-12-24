@@ -25,3 +25,5 @@ jobs:
         run: ./run_and_check.sh python3 focusing.py
       - name: flatstate.py, the state in closed form and its waves on examples, with controls
         run: ./run_and_check.sh python3 flatstate.py
+      - name: longwindow.py, the energy inequality in long windows on three metrics, with controls
+        run: ./run_and_check.sh python3 longwindow.py
