@@ -1,6 +1,6 @@
 # The regularity scale of the focusing step in semiclassical gravity
 
-**Arhan Canli** (Quantavane). Preprint, 25 December 2026, version 2.0: `paper/main.tex`, `paper/main.pdf`. Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, 26 December 2026, version 2.1: `paper/main.tex`, `paper/main.pdf`. Not peer reviewed.
 
 ## The question
 Light rays that leave a surface at a right angle and converge keep converging until a focal point, if R_ab k^a k^b ≥ 0 for all null k. This is one step in the proofs of singularity theorems. Quantum fields violate the condition, and the step can fail. On which length scale L must a solution of the semiclassical Einstein equation be regular along a light ray, so that a negative expansion stays negative until a focal point?
@@ -64,6 +64,9 @@ Python 3.9 or newer with numpy and sympy. Each program ends with one line `RESUL
 `programs/flatstate.py`, floating point:
 - Part 1: norm, constants, positivity and stress tensor of the state in Theorem 6(b), and an energy inequality that it has to satisfy.
 - Part 2: the waves of Section 6 in one curved metric, for three wave lengths w: their gradient vanishes at the centre, the stress tensor has the size w^(−6) and stays smooth.
+
+## Changes in version 2.1
+Version 2.1 (26 December 2026): sentences in Section 1.7 on the failure of the quantum focusing conjecture in its original form, with one reference (A. Shahbazi-Moghaddam, P. D. Tran, [arXiv:2612.39793](https://arxiv.org/abs/2612.39793)). No theorem, proof, number or program is changed.
 
 ## Changes since version 1.1
 - Sections 8 to 12 are added: Theorems 18, 19, 21, Corollaries 20, 22, Proposition 27 and their proofs, and the program `longwindow.py`.
